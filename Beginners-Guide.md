@@ -5,7 +5,7 @@ This guide will take you through setting up Yacht, adding your first template, a
 Running Yacht is as simple as running the following two commands:
 ```
 docker volume create yacht
-docker run -d -p 8000:8000 -v /var/run/docker.sock:/var/run/docker.sock -v yacht:/config selfhostedpro/yacht:vue
+docker run -d -p 8000:8000 -v /var/run/docker.sock:/var/run/docker.sock -v yacht:/config selfhostedpro/yacht
 ```
 After that you can access Yacht on port 8000 on your server in a web browser.
 
